@@ -1,0 +1,37 @@
+.hero-container {
+    /* background-image: url("{{ asset('build/assets/19.jpg') }}"); */
+    background-image: url("/build/assets/19.jpg"); /* Direct path */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    text-align: center;
+    padding: 180px 20px;
+    
+    
+}
+
+.hero-container h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero-container p {
+    font-size: 1.25rem;
+    margin-bottom: 30px;
+}
+
+.hero-container .btn {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.about-heading {
+    text-align: left; /* Aligns the 'About Us' text to the right */
+    font-weight: bold; /* Makes the text bold */
+    color: blue; /* Makes the text blue */
+}
